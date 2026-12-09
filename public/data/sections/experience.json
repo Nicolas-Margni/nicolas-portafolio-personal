@@ -40,6 +40,87 @@
             "items": [
                 {
                     "id": 1,
+                    "img": "images/pictures/experience-wingo.jpg",
+                    "faIcon": "",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "preview": {
+                        "links": [
+                            {"href": "https://wingo.com.ar/landing/", "tooltipString": "view_live_site", "faIcon": "fa-solid fa-globe"},
+                            {"href": "https://www.linkedin.com/in/nicolasagustinmargni/", "tooltipString": "see_on_linkedin", "faIcon": "fa-brands fa-linkedin"}
+                        ],
+                        "screenshots": []
+                    },
+                    "dateStart": {"year": 2026, "month": 7},
+                    "dateEnd": {"now": true},
+                    "locales": {
+                        "en": {
+                            "title": "{{Full Stack}} Developer",
+                            "province": "",
+                            "country": "Hybrid, Argentina",
+                            "institution": "Freelance",
+                            "text": "Built from scratch the company's technology systems for land management and client administration: database, admin dashboards, client portal and WhatsApp bot. I was also mainly in charge of security. Highlights — details on LinkedIn:",
+                            "list": [
+                                "Designed the Supabase database from scratch, normalized, covering properties, clients and preferences",
+                                "Developed a corporate dashboard so staff can manage properties, approve clients and handle their data",
+                                "Created a portal where clients browse lands and set their preferences through a personal link",
+                                "Managed a WhatsApp bot connected to the database for queries, sign-ups, opt-outs and monthly offers",
+                                "Implemented RLS policies, permission restrictions and validation of the bot's connections",
+                                "Wrote the complete project documentation"
+                            ],
+                            "tags": ["TypeScript", "Supabase", "PostgreSQL", "Edge Functions", "WhatsApp", "Manychat", "Cloudflare", "RLS"]
+                        },
+                        "es": {
+                            "title": "Desarrollador {{Full Stack}}",
+                            "province": "",
+                            "country": "Híbrido, Argentina",
+                            "institution": "Freelance",
+                            "text": "Desarrollé desde cero los sistemas tecnológicos de la empresa para la gestión de terrenos y la administración de clientes: base de datos, paneles de administración, portal de clientes y bot de WhatsApp. También me encargué principalmente de la seguridad. Highlights — detalles en LinkedIn:",
+                            "list": [
+                                "Diseñé desde cero la base de datos en Supabase, normalizada y con propiedades, clientes y preferencias",
+                                "Desarrollé un dashboard corporativo para que el personal administre propiedades, apruebe clientes y gestione sus datos",
+                                "Creé un portal donde los clientes consultan terrenos y cargan sus preferencias mediante un enlace personal",
+                                "Administré un bot de WhatsApp conectado a la base de datos para consultas, registros, bajas y envíos mensuales",
+                                "Implementé políticas RLS, restricción de permisos y validación de las conexiones del bot",
+                                "Redacté la documentación completa del proyecto"
+                            ],
+                            "tags": ["TypeScript", "Supabase", "PostgreSQL", "Edge Functions", "WhatsApp", "Manychat", "Cloudflare", "RLS"]
+                        },
+                        "fr": {
+                            "title": "Développeur {{Full Stack}}",
+                            "province": "",
+                            "country": "Hybride, Argentina",
+                            "institution": "Freelance",
+                            "text": "Développement de A à Z des systèmes technologiques de l'entreprise pour la gestion de terrains et l'administration des clients : base de données, tableaux de bord d'administration, portail client et bot WhatsApp. J'étais aussi principalement en charge de la sécurité. Points clés — détails sur LinkedIn :",
+                            "list": [
+                                "Conception de la base de données Supabase de A à Z, normalisée, avec propriétés, clients et préférences",
+                                "Développement d'un tableau de bord interne pour gérer les propriétés, approuver les clients et gérer leurs données",
+                                "Création d'un portail où les clients consultent les terrains et définissent leurs préférences via un lien personnel",
+                                "Administration d'un bot WhatsApp connecté à la base de données pour les demandes, inscriptions, désinscriptions et envois mensuels",
+                                "Mise en place de politiques RLS, de restrictions de permissions et de validation des connexions du bot",
+                                "Rédaction de la documentation complète du projet"
+                            ],
+                            "tags": ["TypeScript", "Supabase", "PostgreSQL", "Edge Functions", "WhatsApp", "Manychat", "Cloudflare", "RLS"]
+                        },
+                        "pt": {
+                            "title": "Desenvolvedor {{Full Stack}}",
+                            "province": "",
+                            "country": "Híbrido, Argentina",
+                            "institution": "Freelance",
+                            "text": "Desenvolvi do zero os sistemas tecnológicos da empresa para a gestão de terrenos e a administração de clientes: banco de dados, painéis de administração, portal de clientes e bot de WhatsApp. Também fui responsável principalmente pela segurança. Destaques — detalhes no LinkedIn:",
+                            "list": [
+                                "Projetei do zero o banco de dados no Supabase, normalizado, com propriedades, clientes e preferências",
+                                "Desenvolvi um dashboard corporativo para que a equipe gerencie propriedades, aprove clientes e administre seus dados",
+                                "Criei um portal onde os clientes consultam terrenos e definem suas preferências por meio de um link pessoal",
+                                "Administrei um bot de WhatsApp conectado ao banco de dados para consultas, cadastros, cancelamentos e envios mensais",
+                                "Implementei políticas RLS, restrição de permissões e validação das conexões do bot",
+                                "Redigi a documentação completa do projeto"
+                            ],
+                            "tags": ["TypeScript", "Supabase", "PostgreSQL", "Edge Functions", "WhatsApp", "Manychat", "Cloudflare", "RLS"]
+                        }
+                    }
+                },
+                {
+                    "id": 2,
                     "img": "images/pictures/experience-hilosdelsur.jpg",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
@@ -50,13 +131,13 @@
                         ],
                         "screenshots": []
                     },
-                    "dateStart": {"year": 2024, "month": 6},
-                    "dateEnd": {"now": true},
+                    "dateStart": {"year": 2026, "month": 2},
+                    "dateEnd": {"year": 2026, "month": 5},
                     "locales": {
                         "en": {
                             "title": "{{Cybersecurity}} & Backend Developer",
                             "province": "",
-                            "country": "Remote",
+                            "country": "Remote, France",
                             "institution": "Freelance",
                             "text": "Developed and secured a full e-commerce platform for the French market, handling API integrations and application security. Highlights — full detail on LinkedIn:",
                             "list": [
@@ -71,7 +152,7 @@
                         "es": {
                             "title": "Desarrollador {{Cybersecurity}} & Backend",
                             "province": "",
-                            "country": "Remoto",
+                            "country": "Remoto, Francia",
                             "institution": "Freelance",
                             "text": "Desarrollé y aseguré una plataforma de e-commerce para el mercado francés, a cargo de integraciones de APIs y seguridad de la aplicación. Highlights — detalle completo en LinkedIn:",
                             "list": [
@@ -86,7 +167,7 @@
                         "fr": {
                             "title": "Développeur {{Cybersécurité}} & Backend",
                             "province": "",
-                            "country": "Télétravail",
+                            "country": "Télétravail, France",
                             "institution": "Freelance",
                             "text": "Développement et sécurisation d'une plateforme e-commerce pour le marché français, en charge des intégrations API et de la sécurité applicative. Points clés — détail complet sur LinkedIn :",
                             "list": [
@@ -101,7 +182,7 @@
                         "pt": {
                             "title": "Desenvolvedor {{Cybersecurity}} & Backend",
                             "province": "",
-                            "country": "Remoto",
+                            "country": "Remoto, França",
                             "institution": "Freelance",
                             "text": "Desenvolvi e protegi uma plataforma de e-commerce para o mercado francês, responsável pelas integrações de APIs e segurança da aplicação. Destaques — detalhes completos no LinkedIn:",
                             "list": [
